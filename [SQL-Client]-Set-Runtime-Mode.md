@@ -1,5 +1,4 @@
-Welcome to the confluent_flink_101 wiki!
-# Set Runtime Mode
+# Description
 - This is to set **BATCH** or **STREAMING mode** for `execution runtime mode`.
 
 # Guide
