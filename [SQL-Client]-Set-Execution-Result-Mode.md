@@ -1,4 +1,4 @@
-# Set Execution Result Mode
+# Description
 - This is to set **display result mode** for SQL Client.
 
 # Guide
