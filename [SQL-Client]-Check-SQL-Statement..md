@@ -9,7 +9,7 @@
 
 > ![image](https://github.com/user-attachments/assets/432663e2-5186-4e37-bf73-04a306aad9c9)
 
-### SQL Client
+### SQL Client: -
 - Run SQL below in SQL Client.
     > ```sql
     > SHOW CREATE TABLE <TABLE NAME>;
